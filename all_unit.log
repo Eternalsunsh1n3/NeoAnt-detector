@@ -1,0 +1,32 @@
+test_adaptive_window_requires_explicit_selection (test_gui_backend.AcquisitionTests.test_adaptive_window_requires_explicit_selection) ... ok
+test_automatic_sampling_policies_validated (test_gui_backend.AcquisitionTests.test_automatic_sampling_policies_validated) ... ok
+test_bad_baseline_cannot_be_applied (test_gui_backend.AcquisitionTests.test_bad_baseline_cannot_be_applied) ... ok
+test_default_settings_and_loader_unchanged (test_gui_backend.AcquisitionTests.test_default_settings_and_loader_unchanged) ... ok
+test_fractional_manual_source_has_no_integer_truncation (test_gui_backend.AcquisitionTests.test_fractional_manual_source_has_no_integer_truncation) ... ok
+test_fresh_engine_does_not_leak_notch_or_settings (test_gui_backend.AcquisitionTests.test_fresh_engine_does_not_leak_notch_or_settings) ... ok
+test_legacy_baseline_window_edits_do_not_switch_engine (test_gui_backend.AcquisitionTests.test_legacy_baseline_window_edits_do_not_switch_engine) ... ok
+test_manual_source_changes_time_scale_explicitly (test_gui_backend.AcquisitionTests.test_manual_source_changes_time_scale_explicitly) ... ok
+test_manual_target_resamples_without_retiming (test_gui_backend.AcquisitionTests.test_manual_target_resamples_without_retiming) ... ok
+test_native_low_rate_invalid_band_has_clear_error (test_gui_backend.AcquisitionTests.test_native_low_rate_invalid_band_has_clear_error) ... ok
+test_native_mode_preserves_selected_samples (test_gui_backend.AcquisitionTests.test_native_mode_preserves_selected_samples) ... ok
+test_notch_is_not_added_by_switching_background (test_gui_backend.AcquisitionTests.test_notch_is_not_added_by_switching_background) ... ok
+test_preview_matches_sampling_plan (test_gui_backend.AcquisitionTests.test_preview_matches_sampling_plan) ... ok
+test_selected_channel_actual_header_rate (test_gui_backend.AcquisitionTests.test_selected_channel_actual_header_rate) ... ok
+test_type_profile_explicitly_changes_profile (test_gui_backend.AcquisitionTests.test_type_profile_explicitly_changes_profile) ... ok
+test_1000_hz_retains_original_class (test_gui_backend.RateFilterTests.test_1000_hz_retains_original_class) ... ok
+test_explicit_new_rate_preserves_iir_time_constant (test_gui_backend.RateFilterTests.test_explicit_new_rate_preserves_iir_time_constant) ... ok
+test_advanced_json_restores_actual_duration_and_new_controls (test_gui_windows.SettingsRoundTripTests.test_advanced_json_restores_actual_duration_and_new_controls) ... ok
+test_advanced_override_baseline_stays_in_sync (test_gui_windows.WindowTests.test_advanced_override_baseline_stays_in_sync) ... ok
+test_cancel_dialogs_changes_nothing (test_gui_windows.WindowTests.test_cancel_dialogs_changes_nothing) ... ok
+test_invalid_baseline_rejected (test_gui_windows.WindowTests.test_invalid_baseline_rejected) ... ok
+test_invalid_sampling_is_rejected_in_dialog (test_gui_windows.WindowTests.test_invalid_sampling_is_rejected_in_dialog) ... ok
+test_legacy_baseline_size_apply_retains_algorithm (test_gui_windows.WindowTests.test_legacy_baseline_size_apply_retains_algorithm) ... ok
+test_manual_source_and_target_apply (test_gui_windows.WindowTests.test_manual_source_and_target_apply) ... ok
+test_profile_is_only_applied_by_button (test_gui_windows.WindowTests.test_profile_is_only_applied_by_button) ... ok
+test_sampling_result_queue_is_not_a_done_message (test_gui_windows.WindowTests.test_sampling_result_queue_is_not_a_done_message) ... ok
+test_startup_retains_all_current_visible_settings (test_gui_windows.WindowTests.test_startup_retains_all_current_visible_settings) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 3.423s
+
+OK

@@ -1,0 +1,7 @@
+PASS default duration 60 analysis_fs 1000
+PASS manual_target duration 60 analysis_fs 500
+PASS manual_source duration 30 analysis_fs 1000
+PASS adaptive duration 60 analysis_fs 1000
+PASS human_profile duration 60 analysis_fs 250
+PASS all GUI worker/preview modes and saved acquisition settings
+PASS default core CSV files byte-identical to previous GUI/v11
